@@ -30,7 +30,7 @@ My interests include cleaning messy datasets, writing useful SQL queries, buildi
 ### 01 · UPI Payment Reliability
 [**Explore project →**](https://github.com/Aryan-Sapkale/UPI-Decline-Analysis-)
 
-Analyze technical payment declines using August 2025 NPCI aggregate data. Compare count-based and rate-based rankings, explore scenarios and export results through a standalone dashboard.
+Rank estimated UPI technical declines by count and rate using 100 published NPCI member-role records. Interactive dashboard includes scenario modeling and CSV export.
 
 **Python · pandas · SQLite · JavaScript**
 
@@ -40,7 +40,7 @@ Analyze technical payment declines using August 2025 NPCI aggregate data. Compar
 ### 02 · Casebook: Legal Analytics
 [**Explore project →**](https://github.com/Aryan-Sapkale/Legal-Case-Analytics-BI-Dashboard)
 
-Explore filings, closures, backlog and resolution time across 1,800 synthetic case records. Includes a web dashboard and editable Power BI project.
+Track case filings, closures, backlog and resolution time across 1,800 synthetic records using an interactive dashboard and an editable Power BI report.
 
 **Python · SQL · Power BI · JavaScript**
 
@@ -52,7 +52,7 @@ Explore filings, closures, backlog and resolution time across 1,800 synthetic ca
 ### 03 · ChatMCA
 [**Explore project →**](https://github.com/Aryan-Sapkale/ChatMCA)
 
-A chatbot project for exploring interactive responses with a Python and Django backend.
+Interactive chatbot prototype with a Python/Django backend.
 
 **Python · Django · Web development**
 
@@ -61,7 +61,7 @@ A chatbot project for exploring interactive responses with a Python and Django b
 
 ### 04 · Legal Document Analyzer
 
-Practice project that extracts PDF text and explores AI-generated document summaries, key clauses and contextual questions using Gemini.
+Extract PDF text and use Gemini for summaries, key-clause identification and document-based Q&A in a Streamlit interface.
 
 **Python · Streamlit · Gemini API**
 
@@ -73,7 +73,7 @@ Practice project that extracts PDF text and explores AI-generated document summa
 ### 05 · Job Application Tracker
 [**Explore project →**](https://github.com/Aryan-Sapkale/Job-Application-Tracker)
 
-Track job applications, interview dates and application statuses in one place. A React interface supports managing and updating individual applications through an API.
+Manage applications, interview dates and hiring statuses in a React dashboard connected to a REST API.
 
 **React · JavaScript · Axios · REST API**
 
