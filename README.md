@@ -67,6 +67,18 @@ Practice project that extracts PDF text and explores AI-generated document summa
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 05 · Job Application Tracker
+[**Explore project →**](https://github.com/Aryan-Sapkale/Job-Application-Tracker)
+
+Track job applications, interview dates and application statuses in one place. A React interface supports managing and updating individual applications through an API.
+
+**React · JavaScript · Axios · REST API**
+
+</td>
+</tr>
 </table>
 
 ## 🧪 Daily Code Lab
