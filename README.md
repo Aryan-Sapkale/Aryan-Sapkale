@@ -70,7 +70,7 @@ Extract PDF text and use Gemini for summaries, key-clause identification and doc
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 05 · Job Application Tracker
 [**Explore project →**](https://github.com/Aryan-Sapkale/Job-Application-Tracker)
@@ -78,6 +78,16 @@ Extract PDF text and use Gemini for summaries, key-clause identification and doc
 Manage applications, interview dates and hiring statuses in a React dashboard connected to a REST API.
 
 **React · JavaScript · Axios · REST API**
+
+</td>
+<td width="50%" valign="top">
+
+### 06 · Computer Vision Project
+[**Explore project →**](https://github.com/Aryan-Sapkale/Computer-Vision-Project)
+
+Explore image restoration, segmentation, feature matching, object detection and motion analysis through practical OpenCV exercises.
+
+**Python · OpenCV · NumPy · Matplotlib · YOLO**
 
 </td>
 </tr>
