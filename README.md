@@ -1,5 +1,7 @@
+<h1 align="center">Hey, I'm Aryan Sapkale 👋</h1>
+<h3 align="center">Data Analytics · AI/ML · Full Stack Development</h3>
 <p align="center">
-  <img src="./assets/banner.svg" alt="Aryan Sapkale — Data Analytics, AI/ML and Full Stack" width="100%" />
+  <img src="./assets/coding-room.gif" width="100%" alt="Original animated pixel-art coding room: rain, monitors and analytics dashboard" />
 </p>
 
 <p align="center">
