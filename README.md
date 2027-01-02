@@ -20,6 +20,7 @@ My interests include cleaning messy datasets, writing useful SQL queries, buildi
 - 🤖 Machine learning and practical generative AI applications
 - 💻 Full-stack and web development
 - 🎯 Open to data analytics, AI/ML and software development internships
+- 🌐 [Portfolio Website](https://aryan-sapkale-data-portfolio.toughrhubarb11.chatgpt.site)
 
 ---
 
